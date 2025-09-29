@@ -1,0 +1,241 @@
+/* Adicionar aqui toda a estilização criada para sua aplicação. */
+*{
+    box-sizing: border-box;
+    margin:0;
+    padding:0;
+}
+
+body{ /*por ser um elemento html nao precisa ter o * */
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 550px;
+}
+
+.header{
+    background-color: black;
+    border-bottom: 5px solid #32b9cd;
+    height: 80px;
+}
+
+.header .container{/*significa que essa estilização esta limitada a esse container dentro da header*/
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 120px; /*ele pega oque esta dentro dele e manda mais para dentro*/
+    height: 100%;
+}
+
+.titulo{
+    color: #32b9cd;
+}
+
+.navbar{
+    display: flex;
+    list-style: none;
+    width: 300px;
+    justify-content: space-between;
+    color: #e3b062;
+}
+
+.navbar a{
+    color: #e3b062;
+    outline: none;
+    text-decoration: none;
+}
+
+.agora{
+    font-weight: bolder;
+}
+
+.banner{
+    height: 400px;
+    width: 100%;
+    background-image: url('../assets/imgs/bg-jelly-fish-para-home.png');
+    background-size: cover;
+}
+
+.banner .container{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.banner .container p{
+    width: 170px;
+    color: white;
+    margin: 0;
+    font-size: 24px;
+}
+
+.banner .container span{
+    font-weight: bolder;
+}
+
+.social{
+    height: 400px;
+    width: 100%;
+    background-color: #dcdcdc;
+}
+
+.social .container{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.boxes {
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.box{
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.box img{
+    width: 120px;
+    height: 120px;
+}
+
+.box h4{
+    margin: 0;
+    margin-top: 10px;
+    color: #ed145b;
+}
+
+.footer{
+    height: 120px;
+    width: 100%;
+    background-color: #32b9cd;
+}
+
+.footer .container{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+}
+
+.footer h4{
+    margin-bottom: 0;
+}
+
+/*aqui termina o index.html :)*/
+
+/* Aqui inicia a tela de login */
+
+.login{
+    height: calc(100vh - 200px);
+    background-image: url("../assets/imgs/bg-jelly-fish-para_outras_pags.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment:fixed;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.login .container {
+    background-color: #e5e5e5;
+    padding: 20px 40px;
+    border-radius: 20px;
+}
+
+.card-login .formulario {
+    display: flex;
+    flex-direction: column;
+    justify-items: center;
+    align-items: center;
+}
+
+.card-login h2 {
+    color: #d46c8c;
+    padding-bottom: 10px;
+    text-align: center;
+}
+
+.formulario .campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+}
+
+.formulario .campo span {
+    color: #d46c8c;
+    font-weight: 600;
+}
+
+.formulario button {
+    margin-top: 10px;
+    background-color: #f1125b;
+    color: white;
+    border: inherit;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: 600;
+}
+
+.campo input{
+    padding: 5px 100px;
+    border-radius: 10px;
+    border-color: #8ccddc;
+    border-style: solid;
+    text-align: center;
+    height: 35px;
+}
+
+@media (max-height: 550px) {
+    .login {
+        min-height: 350px;
+    }
+
+    .login .container {
+        border-radius: 0;
+        width: 100%;
+        height: 100%;
+        min-height: 350px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+    body {
+        width: 100%;
+    }
+}
+
+@media (max-width: 780px) {
+    .header .container {
+        padding: 20px;
+    }
+}
+
+/* Aqui finaliza a tela de login */
+
+.formulario{
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
+
+.card-cadastro h2{
+    text-align: center;
+    color: #d46c8c;
+    padding-bottom: 10px;
+}
+
